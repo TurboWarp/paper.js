@@ -710,8 +710,8 @@ new function() {
                 });
                 parent = node.parentNode;
                 next = node.nextSibling;
-                container.appendChild(node);
                 sandbox.appendChild(container);
+                container.appendChild(node);
             }
             // Have items imported from SVG not bake in all transformations to their
             // content and children, as this is how SVG works too, but preserve the
